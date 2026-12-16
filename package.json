@@ -58,7 +58,7 @@
     "globals": "^17.14.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-node-polyfills": "^0.28.0"
   },
   "overrides": {
